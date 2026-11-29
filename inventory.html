@@ -519,28 +519,7 @@ const BUNDLE_MAP = {
 // EDITABLE — update port_arrival/eta when the forwarder confirms; delete the PO object once goods are received
 // and counted into Shopify. `eta` is the date stock reaches our warehouse (the date it lands in the forecast).
 const INCOMING_POS = [
-  {
-    po: 'PO #011',
-    stage: 'in transit',
-    placed: '2026-06-17',
-    port_arrival: '2026-11-17', // ship due at Felixstowe (Uday, 18 Oct 2026)
-    eta: '2026-11-24',          // ~1 week from Felixstowe to the Stoke warehouse
-    invoice: 'RA26023',
-    // Shipped quantities per commercial invoice RA26023 (22 Sep 2026), batches summed.
-    // No Clean as a Whistle in this batch (Uday, 18 Oct 2026).
-    lines: {
-      'Sunlight Serum': 10073,
-      'Moonlight Serum': 8558,
-      'Sleepytime Gelly': 2733,
-      'Pot of Gold': 2013,
-      'Top of the Morning': 1569,
-      'Richie Rich Rich': 514,
-    },
-    // Also on board but not a forecast SKU: shown in the banner only.
-    other_lines: {
-      'Cotton printed pouches': 1460,
-    },
-  },
+  // PO #011 (invoice RA26023) landed 25 Nov 2026 and was added to Shopify on 29 Nov 2026, so it is removed.
 ];
 // SKUs whose next PO cannot be placed yet. They stay in the forecast table with an "On hold"
 // status, but are left out of the Next PO and SKUs-needing-PO cards.

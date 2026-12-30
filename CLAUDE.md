@@ -223,7 +223,7 @@ Uday's first icon opened the full dashboard).
 The P&L figures are **not in this repo** any more. The repo is public, so anything in the HTML
 can be read with curl whether or not the viewer is logged in; a JavaScript gate hides nothing
 from that. Since 19 Oct 2026 the figures live in Supabase table `pnl_monthly` (admin-only RLS):
-one row per fiscal year and month, `fy` = `fy2025` / `fy2026`, `month_idx` 0 = June .. 11 = May,
+one row per fiscal year and month, `fy` = `fy2025` / `fy2026` / `fy2027`, `month_idx` 0 = June .. 11 = May,
 `label` e.g. `May 26`, and total / Shopify / Amazon columns that mirror the old arrays:
 `revenue`, `shop_rev`, `amz_rev`, `prod_cost`, `shop_prod_cost`, `amz_prod_cost`, `fulfilment`,
 `shop_fulf`, `amz_fulf`, `ad_spend`, `shop_ads`, `amz_ads`, `fixed_subs`, `shop_fixed`,
